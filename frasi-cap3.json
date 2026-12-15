@@ -1,0 +1,132 @@
+{
+ "c3_i1": [
+  "o",
+  "Stanotte preparo la mia fuga.",
+  "[whispers]"
+ ],
+ "c3_i2": [
+  "o",
+  "Se sbaglio un passo, mi scoprono.",
+  "[worried]"
+ ],
+ "c3_i3": [
+  "o",
+  "Allora disegno il piano sul muro.",
+  "[determined]"
+ ],
+ "c3_forme": [
+  "g",
+  "Ovale: parti o finisci. Rettangolo: fai.",
+  "[warmly]"
+ ],
+ "c3_guarda": [
+  "g",
+  "Guarda: metto il pezzo che manca.",
+  "[warmly]"
+ ],
+ "c3_q1": [
+  "o",
+  "Ho la chiave. Cosa apro?",
+  "[curious]"
+ ],
+ "c3_q2": [
+  "o",
+  "Cammino fino alla barca. E poi?",
+  "[curious]"
+ ],
+ "c3_q3": [
+  "o",
+  "Ultimo pezzo: con che forma finisco?",
+  "[curious]"
+ ],
+ "c3_q4": [
+  "o",
+  "La guardia non dorme. Che faccio?",
+  "[whispers]"
+ ],
+ "c3_q5": [
+  "o",
+  "Prima di aprire, cosa controllo?",
+  "[curious]"
+ ],
+ "c3_q6": [
+  "o",
+  "Il faro mi illumina! Che faccio?",
+  "[worried]"
+ ],
+ "c3_ok1": [
+  "o",
+  "Il piano funziona!",
+  "[happily]"
+ ],
+ "c3_ok2": [
+  "o",
+  "Un passo dopo l'altro, perfetto!",
+  "[proudly]"
+ ],
+ "c3_ok3": [
+  "o",
+  "Che piano furbo!",
+  "[chuckles]"
+ ],
+ "c3_sp_ok": [
+  "g",
+  "Il piano si segue un pezzo alla volta.",
+  "[warmly]"
+ ],
+ "c3_no": [
+  "o",
+  "Ops! Così mi blocco.",
+  "[surprised]"
+ ],
+ "c3_sp_fine": [
+  "g",
+  "Per finire serve l'ovale con la bandiera.",
+  "[gently]"
+ ],
+ "c3_sp_aspetta": [
+  "g",
+  "Se la guardia è sveglia, aspetta.",
+  "[gently]"
+ ],
+ "c3_sp_domanda": [
+  "g",
+  "La domanda va nella forma a punta.",
+  "[gently]"
+ ],
+ "c3_fine": [
+  "o",
+  "Il piano è pronto. Ora scappo!",
+  "[excited]"
+ ],
+ "c3_rombo": [
+  "g",
+  "Rombo: una domanda, sì o no?",
+  "[warmly]"
+ ],
+ "c3_sp_porta": [
+  "g",
+  "La chiave serve per aprire la porta.",
+  "[gently]"
+ ],
+ "c3_sp_remi": [
+  "g",
+  "Per andare in barca servono i remi.",
+  "[gently]"
+ ],
+ "c3_sp_faro": [
+  "o",
+  "Se il faro è acceso, mi nascondo.",
+  "[whispers]"
+ ],
+ "c3_no_dorme": [
+  "g",
+  "La guardia dorme? No: aspetto.",
+  "[warmly]"
+ ],
+ "c3_si_dorme": [
+  "g",
+  "Ora dorme? Sì: prendo la chiave.",
+  "[warmly]"
+ ]
+}

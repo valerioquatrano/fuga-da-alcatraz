@@ -1,0 +1,220 @@
+{
+"intro1": [
+"o",
+"Che noia… sempre la stessa sveglia.",
+"[sighs]"
+],
+"intro2": [
+"o",
+"E nel cortile sempre in tondo.",
+"[bored]"
+],
+"guarda": [
+"g",
+"Guarda: scelgo due. Poi premo via.",
+"[warmly]"
+],
+"tocca": [
+"g",
+"Ora tocca a te.",
+"[cheerfully]"
+],
+"l1": [
+"o",
+"Tre lanterne: quanti giri faccio?",
+"[curious]"
+],
+"l2": [
+"o",
+"Metti le frecce. Poi il numero.",
+"[curious]"
+],
+"l3": [
+"o",
+"La scala! Salgo due pioli alla volta.",
+"[excited]"
+],
+"l4": [
+"o",
+"Scala lunga. Cinque pioli alla volta.",
+"[surprised]"
+],
+"l5": [
+"o",
+"Abbottono la giacca. Fino a quando?",
+"[curious]"
+],
+"ok1": [
+"o",
+"Evviva, preciso preciso!",
+"[happily]"
+],
+"ok2": [
+"o",
+"Che campione che sono!",
+"[proudly]"
+],
+"ok3": [
+"o",
+"Perfetto. Neanche sudato.",
+"[chuckles]"
+],
+"poco": [
+"o",
+"Ehi! Mi sono fermato presto.",
+"[surprised]"
+],
+"tanto": [
+"o",
+"Troppe volte! Mi gira la testa.",
+"[dizzy]"
+],
+"mai": [
+"o",
+"Aiuto, non mi fermo più!",
+"[shouts]"
+],
+"sp_ok_n": [
+"g",
+"Il numero dice quante volte Otto ripete la mossa.",
+"[warmly]"
+],
+"sp_ok_giacca": [
+"g",
+"Si ferma quando tutti i bottoni sono chiusi.",
+"[warmly]"
+],
+"sp_poco": [
+"g",
+"Numero piccolo. Contane di più.",
+"[gently]"
+],
+"sp_tanto": [
+"g",
+"Numero grande. Contane di meno.",
+"[gently]"
+],
+"sp_mai": [
+"g",
+"Non era il momento giusto per fermarsi.",
+"[gently]"
+],
+"ordine": [
+"g",
+"Frecce sbagliate. Segui il sentiero giallo.",
+"[gently]"
+],
+"fine": [
+"o",
+"Ora studio le guardie: mi serve per fuggire.",
+"[determined]"
+],
+"st1": [
+"o",
+"Sono Otto. Adoro le torte!",
+"[warmly]"
+],
+"st2": [
+"o",
+"Un giorno mangio quelle del sindaco. Tutte!",
+"[surprised]"
+],
+"st3": [
+"o",
+"Così finisco ad Alcatraz, sull'isola.",
+"[softly]"
+],
+"st4": [
+"o",
+"Qui i giorni sono tutti uguali.",
+"[slowly]"
+],
+"c2_guarda": [
+"g",
+"Guarda: le guardie si ripetono.",
+"[warmly]"
+],
+"c2_chi": [
+"o",
+"Chi arriva dopo?",
+"[curious]"
+],
+"c2_ok1": [
+"o",
+"Lo sapevo! Arriva proprio lui!",
+"[happily]"
+],
+"c2_ok2": [
+"o",
+"Ho capito il trucco delle guardie!",
+"[proudly]"
+],
+"c2_ok3": [
+"o",
+"Tornano sempre nello stesso ordine!",
+"[chuckles]"
+],
+"c2_no1": [
+"o",
+"Ah no, quello passa dopo!",
+"[surprised]"
+],
+"c2_no2": [
+"o",
+"Ops! Guardiamo di nuovo la fila.",
+"[gently]"
+],
+"c2_sp_no": [
+"g",
+"Guarda: questo pezzo si ripete.",
+"[gently]"
+],
+"c2_sp_ok": [
+"g",
+"Hai trovato cosa si ripete.",
+"[warmly]"
+],
+"c2_fine": [
+"o",
+"Conosco i turni! Ora faccio un piano.",
+"[excited]"
+],
+"c2_gesso": [
+"o",
+"Disegno il piano di fuga, così lo ricordo.",
+"[whispers]"
+],
+"c2_i1": [
+"o",
+"Di notte spio le guardie: si danno il turno.",
+"[whispers]"
+],
+"c2_i2": [
+"o",
+"Se capisco i loro turni, so quando scappare.",
+"[whispers]"
+],
+"c2_i3": [
+"o",
+"Indovino quale guardia arriva dopo.",
+"[curious]"
+],
+"c1_a": [
+"o",
+"Chiuso qui dentro, rischio di impazzire.",
+"[worried]"
+],
+"c1_b": [
+"o",
+"Conto i giri nel cortile, sennò impazzisco.",
+"[determined]"
+],
+"a_mano": ["g", "Tocca dove indica la mano.", "[warmly]"],
+"a_faccio": ["g", "Ti faccio vedere io. Guarda!", "[warmly]"],
+"a_avanti": ["g", "Tocca la freccia per andare avanti.", "[warmly]"],
+"c1_c": [
+"o",
+"E intanto penso a come fuggire.",
+"[whispers]"
+]
+}
