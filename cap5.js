@@ -279,7 +279,7 @@ export default async function (G, daQuadro = 0) {
     await aspetta(.6); $('piano').style.display = 'none'; $('piano').style.pointerEvents = 'auto';
     await dici('tocca');
   }
-  for (let i = daQuadro; i < QUADRI.length; i++) await quadro(i);
+  for (let i = daQuadro; i < QUADRI.length; i++) { G.segnaPunto(5, i); await quadro(i); }
   await dici('c5_fine'); zitto(); $('livelli').innerHTML = ''; $('scelte').innerHTML = '';
   stile.remove();
 }

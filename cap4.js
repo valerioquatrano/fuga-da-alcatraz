@@ -316,7 +316,7 @@ export default async function (G, daQuadro = 0) {
 
   if (daQuadro === 'sfondo') { isola(MAPPE[5]); stile.remove(); return; }  // solo il mondo, per window.__sfondo
   if (!daQuadro) { await apertura(); await tutorial(); }
-  for (let i = daQuadro; i < MAPPE.length; i++) await quadro(MAPPE[i], i);
+  for (let i = daQuadro; i < MAPPE.length; i++) { G.segnaPunto(4, i); await quadro(MAPPE[i], i); }
   await dici('c4_fine'); zitto(); $('livelli').innerHTML = '';
   $('programma').innerHTML = ''; $('scelte').innerHTML = ''; stile.remove();
 }

@@ -366,12 +366,12 @@ export default async function (G, daQuadro = 0) {
     for (const n of [1, 1, 1]) { G.festa(n); suono('campana', .7); suono('giusto'); await aspetta(.6); }
     await dici('c6_badge'); suono('giusto'); G.festa(1); zitto();
     window.PREMIAZIONE = () => true;  // il badge l'ha appena detto il gioco: il menu non lo ripete
-    try { const chi = localStorage.getItem('ej-attivo'); localStorage.setItem('alcatraz-finita' + (chi ? '@' + chi : ''), '1'); } catch (e) {}  // il menu segna il gioco finito
+    try { const chi = localStorage.getItem('ej-attivo'); localStorage.setItem('alcatraz-finita' + (chi ? '@' + chi : ''), '1'); localStorage.removeItem('alcatraz-punto'); } catch (e) {}  // il menu segna il gioco finito
   }
 
   if (daQuadro === 'sfondo') { scena(QUADRI[5]); M.cose = [oggetto('faro', .5)]; stile.remove(); regole.remove(); vedo.remove(); return; }  // solo il mondo, per window.__sfondo
   if (!daQuadro) { await apertura(); await tutorial(); }
-  for (let i = daQuadro; i < QUADRI.length; i++) await quadro(QUADRI[i], i);
+  for (let i = daQuadro; i < QUADRI.length; i++) { G.segnaPunto(6, i); await quadro(QUADRI[i], i); }
   await finale();
   await premio();  // il badge resta sullo schermo: il gioco è finito
   regole.remove(); vedo.remove();

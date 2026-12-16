@@ -263,7 +263,7 @@ export default async function (G, daQuadro = 0) {
     await aspetta(.6); tavola.style.display = 'none'; $('piano').style.pointerEvents = 'auto'; tavola.style.pointerEvents = 'auto';
     await dici('tocca');
   }
-  for (let i = daQuadro; i < QUADRI.length; i++) await quadro(QUADRI[i], i);
+  for (let i = daQuadro; i < QUADRI.length; i++) { G.segnaPunto(3, i); await quadro(QUADRI[i], i); }
   $('livelli').innerHTML = '';
   const da = M.barca.position.x, io = M.otto.g.position.x;
   const via = tween(3, k => { M.barca.position.x = da + k * 4; M.otto.g.position.x = io + k * 4; M.remi.forEach(r => r.rotation.y = Math.sin(k * Math.PI * 8) * .5); });

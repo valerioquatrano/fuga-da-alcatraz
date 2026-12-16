@@ -1245,11 +1245,12 @@ async function versoCapitolo3() {
   for (const q of tratti) { linea(...q); suono('passo', .25); await tween(.22, k => otto.bracci[1].rotation.x = -2.2 - Math.sin(k * Math.PI) * .4); }
   await voce; await aspetta(.8);
 }
+function segnaPunto(c, q) { try { localStorage.setItem('alcatraz-punto', c + ':' + q); } catch (e) {} }
 async function capitolo2(daQuadro = 0) {
   ritratti();
   if (!daQuadro) await capitoloDueInizio();
   if (!daQuadro) await quadroSchema({fila: ['T', 'n', 'T', 'n'], giusta: 'T', scelte: ['n', 'T', 'b'], periodo: 2}, 0, true);
-  for (let i = daQuadro; i < SCHEMI.length; i++) await quadroSchema(SCHEMI[i], i, false);
+  for (let i = daQuadro; i < SCHEMI.length; i++) { segnaPunto(2, i); await quadroSchema(SCHEMI[i], i, false); }
   contatore(6);
   await dici('c2_fine'); zitto();
   await versoCapitolo3(); zitto();
@@ -1259,12 +1260,13 @@ async function capitolo2(daQuadro = 0) {
 // G e' tutto cio' che un capitolo puo' usare; le sue frasi stanno in frasi-capN.json
 const G = {THREE, $, get S() { return S; }, get vivi() { return vivi; }, get VEL() { return VEL; },
   tween, aspetta, muovi, muoviCam, telecamera, mat, lume, mesh, box, cil, sfera, gruppo, tela, caso, pietre, piastrelle, lampada, sbarre, mare, faro, rossa, torta,
-  nuovaScena, nave, vela, SCAFO, figura, figure, cella, cellaVera, segni, persona, guardia, cammina, salta, esulta, solido, suono, dici, zitto, dissolvi, contatore, avanti, festa, mano, manoSu, aiutante, PR, el, svg, icoFreccia, FR, PASSO};
+  nuovaScena, nave, vela, SCAFO, figura, figure, cella, cellaVera, segni, persona, guardia, cammina, salta, esulta, solido, suono, dici, zitto, dissolvi, contatore, avanti, festa, mano, manoSu, aiutante, PR, el, svg, icoFreccia, FR, PASSO, segnaPunto};
 async function capitoli(da, quadro = 0) {
   for (let c = da; c <= 6; c++) {
     let m;
     try { m = await import(`./cap${c}.js`); } catch (e) { if (c === da) throw e; break; }  // capitolo non ancora costruito
     $('piano').style.display = 'none'; $('piano').style.pointerEvents = 'auto'; $('scelte').style.visibility = 'visible';
+    if (!(c === da && quadro)) segnaPunto(c, 0);
     await m.default(G, c === da ? quadro : 0); zitto();
     window['FINITO' + c] = true;
   }
@@ -1286,6 +1288,13 @@ async function parti(daLivello = 0, senzaStoria = false) {
   const cap = +Q.get('capitolo') || 1;
   if (cap === 2) return capitolo2(+Q.get('quadro') || 0);
   if (cap > 2) return capitoli(cap, +Q.get('quadro') || 0);
+  // si riparte dal punto dove si era (capitolo:quadro)
+  let punto = null; try { if (!daLivello && !Q.has('capitolo')) punto = localStorage.getItem('alcatraz-punto'); } catch (e) {}
+  if (punto) {
+    const [c, q] = punto.split(':').map(Number);
+    if (c === 1) { daLivello = Math.min(q, LIVELLI.length - 1); senzaStoria = true; }
+    else if (c >= 2 && c <= 6) { ritratti(); if (c === 2) { await capitolo2(q); return capitoli(3); } return capitoli(c, q); }
+  }
   if (!senzaStoria) await storia();
   if (!daLivello) {
     await dissolvi(() => { cortile(); const o = persona(2.6, 0); telecamera([0, 4.6, 8.4], [0, 1, -1], 40);
@@ -1299,7 +1308,7 @@ async function parti(daLivello = 0, senzaStoria = false) {
     await dici('c1_c'); S.remove(idea);
     await tutorial();
   }
-  for (let i = daLivello; i < LIVELLI.length; i++) await livello(i);
+  for (let i = daLivello; i < LIVELLI.length; i++) { segnaPunto(1, i); await livello(i); }
   contatore(LIVELLI.length, LIVELLI.length);
   await dissolvi(() => { cortile(); $('piano').style.display = 'none'; const o = persona(-2.6, .6, {ry: 1.1}); const gu = guardia('n', 3.4, -1.6); gu.g.rotation.y = -Math.PI / 2; telecamera([0, 4.4, 8.6], [0, 1.2, -1], 40);
     vivi.push(t => { const x = 3.4 - (t * .45) % 4.2; gu.g.position.x = x; const s = Math.sin(t * 6); gu.gambe[0].rotation.x = s * .5; gu.gambe[1].rotation.x = -s * .5; o.testa.rotation.y = Math.min(1.1, Math.atan2(x + 2.6, -2.2) - 1.1); }); });
